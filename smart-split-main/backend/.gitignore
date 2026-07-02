@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+env/
+venv/
+.venv/
+.env
+
+# Firebase — NEVER commit credentials
+firebase/serviceAccountKey.json
+*.json.key
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log

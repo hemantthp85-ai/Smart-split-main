@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BALANCEIQ</string>
+    <string name="title_activity_main">BALANCEIQ</string>
+    <string name="package_name">com.splitsmart.app</string>
+    <string name="custom_url_scheme">com.splitsmart.app</string>
+</resources>
